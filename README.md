@@ -1,38 +1,60 @@
-# Melanoma Skin Cancer Detection
+# Skin Cancer Detection
 
-Melanoma Skin Cancer Detection is a web application designed to assist users in identifying melanoma skin cancer by analyzing uploaded images. With its intuitive interface and powerful backend, users can quickly upload images of skin lesions and receive predictions about potential melanoma, aiding in early detection and treatment.
+A machine-learning web application that analyzes an uploaded skin-lesion image and returns a model prediction for melanoma screening support.
+
+> **Medical disclaimer:** This project is an educational demonstration, not a diagnostic device. It must not be used as a substitute for professional medical evaluation, diagnosis, or treatment. Consult a qualified healthcare professional for medical concerns.
+
+## Overview
+
+The application provides a simple upload workflow for testing an image-classification model through a web interface. It demonstrates how computer-vision models can be integrated into a Flask application for early-screening research.
 
 ## Features
 
-- **Image Upload**: Users can easily upload images of skin lesions through the user-friendly interface.
-- **Prediction**: The application provides predictions about potential melanoma based on the uploaded images.
-- **Early Detection**: By identifying melanoma early, users can take proactive measures for treatment and prevention.
-- **Responsive Design**: The web application is designed to be responsive, ensuring a seamless experience across different devices.
+- Upload a skin-lesion image through a web interface
+- Generate a melanoma-related model prediction
+- Responsive frontend built for desktop and mobile use
+- Container-ready project setup
 
-## Usage
+## Technology Stack
 
-1. **Upload Image**: Click on the "Choose File" button and select an image of the skin lesion you want to analyze.
-2. **Prediction**: After uploading the image, click on the "Predict" button to receive a prediction about potential melanoma.
-3. **View Details**: If melanoma is detected, users can click on the "View Details" button to learn more about the diagnosis and possible treatment options.
+Python · Flask · TensorFlow/Keras · Scikit-learn · HTML/CSS/JavaScript · Docker
 
-## Technologies Used
+## Getting Started
 
-- **Frontend**: HTML, CSS, JavaScript
-- **Backend**: Python (Flask framework)
-- **Machine Learning**: TensorFlow, Scikit-learn
-- **Deployment**: Docker, Heroku
+### Prerequisites
 
-## Installation
+- Python 3.9 or later
+- pip
 
-1. Clone the repository:
-git clone <https://github.com/DiwakarNadar/Melonoma_SkinCancer_Detection>
+### Installation
 
-2. Navigate to the project directory:
-cd melanoma-skin-cancer-detection
-
-3. Install dependencies:
+```bash
+git clone https://github.com/Akashshiva/Skin_Cancer_Detection.git
+cd Skin_Cancer_Detection
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS/Linux
+source .venv/bin/activate
 pip install -r requirements.txt
+```
 
-4. Run the application:
+### Run Locally
+
+Use the repository's application entry point after installing dependencies:
+
+```bash
 python app.py
+```
 
+Then open the local address printed in the terminal and upload a supported image.
+
+## Responsible Use and Limitations
+
+- Model output is probabilistic and can be wrong.
+- Dataset composition, image quality, lighting, and skin-tone representation can affect results.
+- Clinical validation, human review, privacy controls, and regulatory review are required before any real-world healthcare use.
+
+## License
+
+No license has been specified. Add a license before using or distributing this project beyond personal or educational purposes.
